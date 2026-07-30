@@ -8,7 +8,7 @@ https://goodiptv.club/other/cwjd.m3u8?userid=5360729772&sign=3a086480f0101702185
 #EXTINF:-1 tvg-name="五星体育" tvg-logo="https://cdn.jsdelivr.net/gh/mursor1985/epg/logo/五星体育.png" group-title="其他",五星体育
 https://goodiptv.club/other/wxty.m3u8?userid=5360729772&sign=1be83bb26f1b3d5e88227d1a462790ad32a27deb2ef287945da26f73e2e51828f888df98eca77d3ae507a8af6e537cb59057ba7093bcf74bca82a053493efc1dade218da65a380b7ba44d702&auth_token=26459f8a620cd24b6a8573c8846770fa
 #EXTINF:-1 tvg-name="CCTV1综合" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/2201/057/821/202204010054_1626677502161_H169_1080.jpg" group-title="央视", CCTV1综合
-https://goodiptv.club/mg/608807420.m3u8?userid=1286697981&sign=1e595a70b3c1419b7a731efa90dd40aac85fd55018ed4328fe383d68a0c9bd0cb73f3c12e17784a4bb59254e18ea3faed9857ad2d0491f7963d49604cd5877159a309fb8d3427da5ce506d2098985038e5&auth_token=2abb3458dd55f961fdeea95203014c94
+https://goodiptv.club/mg/608807420.m3u8?userid=5360729772&sign=f8b2c8574d5178f4592d3311e7ef1fc88ebd38728c154741a767b22acdadb499ab1075bc433e8b469d3fec4ae5e67b3fbff93a4d0696f4dc1e4001872767a12227973390c06b37&auth_token=26459f8a620cd24b6a8573c8846770fa
 #EXTINF:-1 tvg-name="CCTV2财经" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/346/945/202205311432_1653977575541_H169_1080.jpg" group-title="央视", CCTV2财经
 https://goodiptv.club/mg/631780532.m3u8?userid=1286697981&sign=0de7c4fe604e1c265a624db0411566866f95528c31eadd91d81ceefbd7b2c2e2dfaed78441a837ec435962348dcd0dcda6bfdcc9ca1870586846b464a539b26ff02d4e1e4763bed591ec3e8991bb69ea79&auth_token=2abb3458dd55f961fdeea95203014c94
 #EXTINF:-1 tvg-name="CCTV3综艺" tvg-logo="https://wapx.cmvideo.cn/publish/poms/image/5500/212/864/202204010055_1626679292691_H169_1080.jpg" group-title="央视", CCTV3综艺
